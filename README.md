@@ -11,7 +11,7 @@
 🤖 Also a **Volunteer Robotics Researcher <span>@</span>LASER**, developing software and autonomous robotic systems with **ROS 2**.<br>
 🧠 Deeply interested in **Artificial Intelligence** and **Cybersecurity**, alongside electronics and embedded development.<br>
 💬 Always happy to chat about AI, robotics, embedded systems, cybersecurity, or any of the projects here — feel free to reach out!<br>
-🌐 You can check out some of my public work in [`gesture-detector-JAMES`](https://github.com/fmsgomes/gesture-detector-JAMES) and [`hospital-management-system`](https://github.com/fmsgomes/hospital-management-system).
+🌐 You can check out some of my public work in [`gesture-detector-JAMES`](https://github.com/fmsgomes/gesture-detector-JAMES), [`hospital-management-system`](https://github.com/fmsgomes/hospital-management-system) and [`ochico-dotfiles-i3wm`](https://github.com/fmsgomes/ochico-dotfiles-i3wm) *(Ubuntu 24.04 + i3wm Caelestia Material 3 rice)*.
 
 ### 🛠️ Tech Stack
 
